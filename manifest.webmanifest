@@ -1,0 +1,10 @@
+{
+  "name": "VANLAISTU08 Legal Hub Pro 2027",
+  "short_name": "Legal Hub",
+  "start_url": "./index.html",
+  "display": "standalone",
+  "background_color": "#f2f6fb",
+  "theme_color": "#102d50",
+  "lang": "vi",
+  "description": "Tra cứu pháp luật Việt Nam từ nguồn chính thức"
+}

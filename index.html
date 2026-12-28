@@ -1,0 +1,147 @@
+<!doctype html>
+<html lang="vi">
+<head>
+<meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<meta name="theme-color" content="#102d50"><meta name="description" content="VANLAISTU08 Legal Hub Pro - tra cứu pháp luật Việt Nam từ nguồn chính thức.">
+<title>VANLAISTU08 | LEGAL HUB PRO 2027</title>
+<link rel="manifest" href="manifest.webmanifest">
+<style>
+:root{--navy:#102d50;--blue:#1877d2;--cyan:#18b6d5;--green:#0c9a83;--orange:#e69a36;--red:#d95561;--purple:#8066d8;--ink:#20334a;--muted:#71839a;--bg:#f2f6fb;--line:#dfe8f1;--white:#fff;--shadow:0 10px 30px #173b5d12}
+*{box-sizing:border-box}body{margin:0;background:var(--bg);font-family:Inter,"Segoe UI",Arial,sans-serif;color:var(--ink)}button,input,select,textarea{font:inherit}button{cursor:pointer}
+.top{background:linear-gradient(115deg,#102d50,#155b91 65%,#13a9c4);color:white;padding:18px max(20px,calc((100% - 1320px)/2))}
+.brand{display:flex;align-items:center;gap:12px}.logo{height:44px;width:44px;border-radius:13px;background:white;color:#176cba;display:grid;place-items:center;font-size:24px;font-weight:900}.brand b{font-size:17px;letter-spacing:.5px}.brand small{display:block;color:#ccecff;font-size:11px;margin-top:3px;letter-spacing:1.2px}
+.hero{display:flex;align-items:end;justify-content:space-between;gap:20px;padding:24px 0 8px}.hero h1{font-size:clamp(25px,4vw,38px);margin:0 0 7px}.hero p{margin:0;color:#d6eaff}.hero-tag{background:#ffffff1c;border:1px solid #ffffff38;border-radius:14px;padding:11px 14px;font-size:12px}
+.wrap{max-width:1320px;margin:auto;padding:0 20px}.main{padding:20px 0 44px}.panel,.card{background:white;border:1px solid var(--line);border-radius:17px;box-shadow:var(--shadow)}.panel{padding:17px}.searchrow{display:flex;gap:9px}.searchrow input{flex:1;min-width:0;padding:14px;border:1px solid #d7e3ef;border-radius:11px;outline:none}.searchrow input:focus,input:focus,select:focus,textarea:focus{border-color:var(--blue);box-shadow:0 0 0 3px #1877d21c;outline:none}
+.btn{border:0;background:var(--blue);color:white;padding:12px 16px;border-radius:11px;font-weight:700}.btn.alt{background:#eaf4ff;color:#1269b5;border:1px solid #c7e2fb}.btn.dark{background:#193b60}.btn.light{background:#f3f7fb;color:#315674;border:1px solid var(--line)}
+.filters,.chips,.actions{display:flex;gap:8px;flex-wrap:wrap;margin-top:11px}.filters select{border:1px solid var(--line);border-radius:10px;padding:10px;background:#fbfdff;color:#36506a;min-width:150px}
+.chip{border:1px solid #dce7f1;background:#f7fbff;color:#4a627a;padding:7px 11px;border-radius:30px;font-size:12px}.chip.active{background:#e5f2ff;border-color:#8ec6f4;color:#1269b5;font-weight:700}
+.grid4{display:grid;grid-template-columns:repeat(4,1fr);gap:12px;margin:16px 0}.stat{padding:14px;display:flex;align-items:center;gap:11px}.ico{width:38px;height:38px;border-radius:11px;display:grid;place-items:center;font-size:19px}.stat strong{display:block;font-size:19px}.stat small{color:var(--muted)}
+.tabs{display:flex;gap:7px;flex-wrap:wrap;margin:18px 0 12px}.tab{border:1px solid var(--line);background:white;color:#49627b;padding:10px 13px;border-radius:10px;font-weight:650}.tab.active{background:#123a63;color:white;border-color:#123a63}
+.sectionhead{display:flex;justify-content:space-between;align-items:center;gap:10px;margin:20px 0 11px}.sectionhead h2{font-size:18px;margin:0}.muted{color:var(--muted);font-size:12px}
+.catgrid{display:grid;grid-template-columns:repeat(6,1fr);gap:9px}.cat{border:1px solid var(--line);background:white;border-radius:13px;padding:12px 10px;text-align:left}.cat:hover,.cat.selected{border-color:#7db9ed;box-shadow:var(--shadow)}.cat i{font-style:normal;font-size:21px;display:block;margin-bottom:6px}.cat b{font-size:13px;display:block}.cat small{font-size:10px;color:var(--muted)}
+.results{display:grid;grid-template-columns:repeat(2,1fr);gap:11px}.doc{padding:15px}.doc h3{font-size:15px;margin:10px 0 6px}.doc p{font-size:12px;color:#62758b;line-height:1.5;margin:0}.kind,.status{font-size:10px;padding:5px 7px;border-radius:7px;font-weight:700}.kind{color:#176cba;background:#eaf4ff}.status{color:#8a621b;background:#fff4df}.doc-top{display:flex;justify-content:space-between;gap:8px}.meta{display:flex;flex-wrap:wrap;gap:10px;color:#71839a;font-size:10px;margin-top:10px}
+.notice{background:#fff9eb;border:1px solid #f1dfb9;color:#75541d;border-radius:12px;padding:12px;font-size:12px;line-height:1.55;margin-top:13px}.goodnote{background:#effaf6;border:1px solid #ccebdd;color:#22634f;border-radius:12px;padding:12px;font-size:12px;line-height:1.5}
+.sources{display:grid;grid-template-columns:repeat(4,1fr);gap:10px}.source{padding:14px}.source b{display:block;margin-bottom:6px}.source p{font-size:12px;color:var(--muted);min-height:36px}.source a{color:#1269b5;font-size:12px;font-weight:700;text-decoration:none}
+.two{display:grid;grid-template-columns:1fr 1fr;gap:12px}.field{display:flex;flex-direction:column;gap:6px;margin:8px 0}.field label{font-size:12px;font-weight:700;color:#52677e}.field input,.field textarea,.field select{width:100%;padding:10px;border:1px solid var(--line);border-radius:9px;background:#fff}.field textarea{min-height:130px;resize:vertical}
+.list{display:flex;flex-direction:column;gap:8px}.saveditem{padding:12px;border:1px solid var(--line);border-radius:11px;background:white}.saveditem b{display:block;font-size:13px}.saveditem small{color:var(--muted)}
+.modal{display:none;position:fixed;inset:0;background:#102d5088;z-index:5;padding:18px;align-items:center;justify-content:center}.modal.open{display:flex}.modalbox{background:white;border-radius:17px;max-width:760px;width:100%;max-height:88vh;overflow:auto;padding:20px}.modalhead{display:flex;justify-content:space-between;gap:10px}.modalhead h2{font-size:19px;margin:0}.close{border:0;background:#eef4fa;border-radius:9px;padding:7px 11px}
+.footer{text-align:center;color:#8291a3;font-size:11px;padding:20px}.hide{display:none!important}
+@media(max-width:850px){.catgrid{grid-template-columns:repeat(3,1fr)}.sources{grid-template-columns:repeat(2,1fr)}}
+@media(max-width:650px){.hero{align-items:start;flex-direction:column}.hero-tag{display:none}.searchrow{flex-direction:column}.grid4{grid-template-columns:repeat(2,1fr)}.results,.two{grid-template-columns:1fr}.wrap{padding:0 12px}.top{padding:16px 14px}}
+</style>
+</head>
+<body>
+<header class="top"><div class="brand"><div class="logo">⚖</div><div><b>VANLAISTU08</b><small>LEGAL HUB PRO · VIETNAM</small></div></div>
+<div class="hero"><div><h1>Tra cứu pháp luật thật dễ dàng</h1><p>Một nền tảng · Nhiều lĩnh vực · Ưu tiên nguồn chính thức · Cập nhật trực tuyến</p></div><div class="hero-tag">✦ LEGAL INTELLIGENCE · 2027</div></div></header>
+<main class="wrap main">
+<section class="panel">
+ <div class="searchrow"><input id="q" placeholder="Nhập số hiệu, tên văn bản, điều khoản hoặc nội dung cần tìm…"><button class="btn" id="search">TRA CỨU NGAY</button></div>
+ <div class="filters">
+  <select id="type"><option value="">Tất cả loại văn bản</option><option>Luật</option><option>Nghị định</option><option>Thông tư</option><option>Quyết định</option><option>Nghị quyết</option><option>Văn bản hợp nhất</option><option>QCVN</option><option>TCVN</option></select>
+  <select id="status"><option value="">Mọi tình trạng hiệu lực</option><option>Đang hiệu lực</option><option>Hết hiệu lực</option><option>Hết hiệu lực một phần</option><option>Đã bị thay thế</option><option>Sắp có hiệu lực</option><option>Cần xác minh</option></select>
+  <select id="domain"><option value="">Mọi lĩnh vực</option><option>Xây dựng</option><option>Đấu thầu</option><option>Đất đai</option><option>Môi trường</option><option>PCCC</option><option>Lao động</option><option>Thuế</option><option>Doanh nghiệp</option><option>Dân sự</option><option>Giao thông</option><option>Y tế</option><option>Giáo dục</option></select>
+  <select id="source"><option value="all">Tìm trên các nguồn</option><option value="vbpl">CSDL quốc gia VBPL</option><option value="chinhphu">Cổng văn bản Chính phủ</option><option value="congbao">Công báo Chính phủ</option><option value="phapdien">Bộ pháp điển</option></select>
+ </div>
+ <div class="chips" id="quick"><button class="chip active" data-domain="">Tất cả</button><button class="chip" data-domain="Xây dựng">Xây dựng</button><button class="chip" data-domain="Đấu thầu">Đấu thầu</button><button class="chip" data-domain="PCCC">PCCC</button><button class="chip" data-domain="Môi trường">Môi trường</button><button class="chip" data-domain="Đất đai">Đất đai</button><button class="chip" data-domain="Thuế">Thuế</button><button class="chip" data-domain="Lao động">Lao động</button></div>
+ <div class="notice"><b>Cách tra cứu trực tuyến:</b> hệ thống mở truy vấn đã lọc tới các nguồn pháp luật chính thức. Kết quả phải được mở và đối chiếu tại trang nguồn. Tích hợp API/NDXP trực tiếp cần tuân thủ hướng dẫn, điều kiện kết nối và quyền truy cập của cơ quan quản lý dữ liệu.</div>
+</section>
+<section class="grid4">
+ <div class="card stat"><div class="ico" style="background:#e7f2ff">📚</div><div><strong>Đa lĩnh vực</strong><small>Tra cứu văn bản</small></div></div>
+ <div class="card stat"><div class="ico" style="background:#e5faf4">✓</div><div><strong>Đối chiếu</strong><small>Hiệu lực pháp lý</small></div></div>
+ <div class="card stat"><div class="ico" style="background:#fff3e4">⇄</div><div><strong>So sánh</strong><small>Trước – sau</small></div></div>
+ <div class="card stat"><div class="ico" style="background:#f1edff">☆</div><div><strong id="savedCount">0</strong><small>Văn bản đã lưu</small></div></div>
+</section>
+<div class="tabs"><button class="tab active" data-tab="searchPane">Tra cứu nhanh</button><button class="tab" data-tab="updatesPane">Văn bản mới & cập nhật</button><button class="tab" data-tab="relationPane">Hiệu lực & thay thế</button><button class="tab" data-tab="comparePane">So sánh văn bản</button><button class="tab" data-tab="savedPane">Đã lưu</button><button class="tab" data-tab="sourcesPane">Nguồn chính thức</button></div>
+<section id="searchPane">
+ <div class="sectionhead"><h2>Khám phá theo lĩnh vực</h2><span class="muted">Chọn lĩnh vực để tạo truy vấn nhanh</span></div><div class="catgrid" id="categories"></div>
+ <div class="sectionhead"><h2>Truy vấn sẵn sàng mở trên nguồn dữ liệu</h2><span class="muted" id="queryLabel">Chưa có truy vấn</span></div><div class="results" id="searchLinks"><div class="card doc">Nhập từ khóa và nhấn “Tra cứu ngay” để tìm trên các cổng chính thức.</div></div>
+</section>
+<section id="updatesPane" class="hide">
+ <div class="sectionhead"><h2>Theo dõi văn bản mới, sắp hiệu lực và thay đổi</h2><span class="muted">Mở tìm kiếm trực tuyến theo chủ đề</span></div>
+ <div class="results" id="updateCards"></div>
+ <div class="notice">Danh sách này tạo truy vấn trực tuyến tại nguồn, không tự khẳng định văn bản nào mới ban hành hay sắp hết hiệu lực. Ngày ban hành, ngày hiệu lực và tình trạng phải kiểm tra trong hồ sơ gốc.</div>
+</section>
+<section id="relationPane" class="hide">
+ <div class="sectionhead"><h2>Quan hệ hiệu lực & lịch sử pháp lý</h2><span class="muted">Không tự suy luận văn bản thay thế</span></div>
+ <div class="two">
+  <div class="card doc"><h3>Tra cứu quan hệ văn bản</h3><p>Tìm văn bản sửa đổi, bổ sung, bãi bỏ, đình chỉ, thay thế hoặc văn bản hợp nhất.</p>
+   <div class="field"><label>Số hiệu hoặc tên văn bản gốc</label><input id="relq" placeholder="Ví dụ: 50/2014/QH13"></div>
+   <div class="actions"><button class="btn" id="relSearch">Tra cứu quan hệ</button></div>
+  </div>
+  <div class="card doc"><h3>Thông tin cần xác minh</h3><ul style="font-size:12px;line-height:1.8;color:#5e7187"><li>Văn bản sửa đổi/bổ sung/bãi bỏ/thay thế.</li><li>Ngày bắt đầu và kết thúc hiệu lực.</li><li>Điều, khoản bị tác động.</li><li>Điều khoản chuyển tiếp.</li><li>Văn bản hợp nhất và bản gốc.</li><li>Nguồn công bố và ngày kiểm tra.</li></ul></div>
+ </div>
+ <div id="relLinks" class="results" style="margin-top:12px"></div>
+</section>
+<section id="comparePane" class="hide">
+ <div class="sectionhead"><h2>So sánh quy định trước – sau</h2><span class="muted">So sánh văn bản do người dùng cung cấp</span></div>
+ <div class="two"><div class="card doc"><div class="field"><label>Văn bản / nội dung phiên bản cũ</label><textarea id="oldText" placeholder="Dán điều khoản hoặc nội dung cũ…"></textarea></div></div><div class="card doc"><div class="field"><label>Văn bản / nội dung phiên bản mới</label><textarea id="newText" placeholder="Dán điều khoản hoặc nội dung mới…"></textarea></div></div></div>
+ <div class="actions"><button class="btn" id="compare">So sánh nội dung</button><button class="btn light" id="clearCompare">Xóa nội dung</button></div><div id="diffResult" class="card doc" style="margin-top:12px">Kết quả so sánh sẽ hiển thị tại đây.</div>
+ <div class="notice">Đây là so sánh văn bản theo nội dung được dán vào, không thay thế việc kiểm tra văn bản sửa đổi chính thức, điều khoản hiệu lực và phạm vi áp dụng.</div>
+</section>
+<section id="savedPane" class="hide"><div class="sectionhead"><h2>Danh sách tra cứu đã lưu</h2><div class="actions"><button class="btn light" id="exportSaved">Xuất JSON</button><button class="btn light" id="importSaved">Nhập JSON</button><input id="importFile" type="file" accept=".json" class="hide"></div></div><div id="savedList" class="list"></div></section>
+<section id="sourcesPane" class="hide">
+ <div class="sectionhead"><h2>Các nguồn dữ liệu pháp luật</h2><span class="muted">Ưu tiên nguồn nhà nước</span></div><div class="sources">
+  <div class="card source"><b>CSDL quốc gia về pháp luật</b><p>Tra cứu VBQPPL, hiệu lực và văn bản liên quan.</p><a href="https://vbpl.vn/" target="_blank" rel="noopener">Mở vbpl.vn ↗</a></div>
+  <div class="card source"><b>Cổng Bộ Tư pháp</b><p>Không gian tra cứu và thông tin pháp luật của Bộ Tư pháp.</p><a href="https://portal.moj.gov.vn/" target="_blank" rel="noopener">Mở portal.moj.gov.vn ↗</a></div>
+  <div class="card source"><b>Cổng văn bản Chính phủ</b><p>Tra cứu văn bản của Chính phủ, Thủ tướng và cơ quan trung ương.</p><a href="https://vanban.chinhphu.vn/" target="_blank" rel="noopener">Mở vanban.chinhphu.vn ↗</a></div>
+  <div class="card source"><b>Công báo Chính phủ</b><p>Tra cứu và đối chiếu công báo văn bản.</p><a href="https://congbao.chinhphu.vn/" target="_blank" rel="noopener">Mở congbao.chinhphu.vn ↗</a></div>
+  <div class="card source"><b>Bộ pháp điển</b><p>Tra cứu hệ thống hóa quy phạm pháp luật theo chủ đề.</p><a href="https://phapdien.moj.gov.vn/" target="_blank" rel="noopener">Mở phapdien.moj.gov.vn ↗</a></div>
+  <div class="card source"><b>Cổng thông tin Chính phủ</b><p>Tin tức chính sách và thông tin chỉ đạo điều hành.</p><a href="https://chinhphu.vn/" target="_blank" rel="noopener">Mở chinhphu.vn ↗</a></div>
+  <div class="card source"><b>Bộ Xây dựng</b><p>Thông tin quản lý ngành xây dựng, quy chuẩn và hướng dẫn.</p><a href="https://moc.gov.vn/" target="_blank" rel="noopener">Mở moc.gov.vn ↗</a></div>
+  <div class="card source"><b>Bộ Công an – PCCC</b><p>Thông tin chuyên ngành PCCC và cứu nạn cứu hộ.</p><a href="https://bocongan.gov.vn/" target="_blank" rel="noopener">Mở bocongan.gov.vn ↗</a></div>
+ </div>
+ <div class="sectionhead"><h2>Thiết lập kết nối dữ liệu</h2></div>
+ <div class="card doc"><p>Kiến trúc sẵn sàng cấu hình bộ kết nối API/NDXP khi được cấp endpoint, thông tin xác thực và tài liệu kỹ thuật. Không tự giả lập dữ liệu chính thức hoặc lưu token vào trình duyệt công khai.</p>
+ <div class="goodnote">Theo hướng dẫn công bố dữ liệu tại Quyết định 2397/QĐ-BTP, cơ quan có hệ thống cần nghiên cứu tài liệu kỹ thuật và phối hợp đầu mối để kết nối qua NDXP. Người dùng thông thường có thể tra cứu miễn phí trên vbpl.vn.</div>
+ <div class="field"><label>Endpoint API do cơ quan quản lý cấp (nếu có)</label><input id="apiEndpoint" placeholder="https://... (để trống nếu chưa được cấp)"></div>
+ <div class="field"><label>Ghi chú cấu hình / đơn vị cấp quyền</label><input id="apiNote" placeholder="Không nhập mật khẩu hoặc token tại đây"></div><button class="btn light" id="saveConfig">Lưu ghi chú cấu hình trên máy này</button><span id="configMsg" class="muted"></span></div>
+</section>
+<div class="notice"><b>Nguyên tắc sử dụng:</b> Legal Hub hỗ trợ tìm kiếm, tổng hợp và tổ chức thông tin. Khi viện dẫn hoặc áp dụng pháp luật, phải mở văn bản gốc, kiểm tra đúng số hiệu, cơ quan ban hành, ngày hiệu lực, tình trạng hiệu lực và các văn bản sửa đổi/thay thế. Không dùng kết quả tìm kiếm hoặc nội dung AI làm căn cứ pháp lý duy nhất.</div>
+</main>
+<footer class="footer">VANLAISTU08 LEGAL HUB PRO 2027 · Local-first PWA · Dữ liệu đã lưu nằm trên thiết bị của người dùng</footer>
+<div class="modal" id="modal"><div class="modalbox"><div class="modalhead"><h2 id="modalTitle">Thông tin</h2><button class="close" id="close">Đóng ✕</button></div><div id="modalBody"></div></div></div>
+<script>
+const $=id=>document.getElementById(id);
+const cats=[['Xây dựng','🏗','Luật · nghị định · QCVN'],['Đấu thầu','📑','Lựa chọn nhà thầu'],['PCCC','🧯','An toàn cháy nổ'],['Môi trường','🌿','Giấy phép · chất thải'],['Đất đai','🏡','Nhà ở · quy hoạch'],['Thuế','💳','GTGT · TNCN'],['Lao động','👥','Lương · BHXH'],['Doanh nghiệp','🏢','Đăng ký · quản trị'],['Giao thông','🚧','Đường bộ · vận tải'],['Dân sự','⚖️','Hợp đồng · tài sản'],['Y tế','✚','Khám chữa bệnh'],['Giáo dục','🎓','Giáo dục · đào tạo']];
+const sources={
+ vbpl:{name:'CSDL quốc gia về pháp luật',url:'https://vbpl.vn/'},
+ chinhphu:{name:'Cổng văn bản Chính phủ',url:'https://vanban.chinhphu.vn/'},
+ congbao:{name:'Công báo Chính phủ',url:'https://congbao.chinhphu.vn/tim-kiem-van-ban.htm'},
+ phapdien:{name:'Bộ pháp điển',url:'https://phapdien.moj.gov.vn/'}
+};
+let activeDomain='',saved=JSON.parse(localStorage.getItem('v08legalSaved')||'[]');
+function esc(s){return String(s).replace(/[&<>"']/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]));}
+function norm(s){return String(s||'').normalize('NFD').replace(/[\u0300-\u036f]/g,'').toLowerCase();}
+function makeQuery(){let q=$('q').value.trim(),domain=$('domain').value||activeDomain,type=$('type').value,status=$('status').value;let parts=[q,domain,type,status].filter(Boolean);return parts.join(' ');}
+function googleUrl(query,domains){return 'https://www.google.com/search?q='+encodeURIComponent('('+domains.map(x=>'site:'+x).join(' OR ')+') '+query);}
+function search(){
+ const q=makeQuery();if(!q){$('q').focus();$('queryLabel').textContent='Vui lòng nhập từ khóa';return;}
+ const chosen=$('source').value;let targets=chosen==='all'?['vbpl','chinhphu','congbao','phapdien']:[chosen];
+ const cards=targets.map(k=>{const s=sources[k];let url=googleUrl(q,[new URL(s.url).hostname]);return `<article class="card doc"><div class="doc-top"><span class="kind">${esc(s.name)}</span><span class="status">Truy vấn trực tuyến</span></div><h3>${esc(q)}</h3><p>Tìm từ khóa trên miền ${esc(new URL(s.url).hostname)}. Kết quả tìm kiếm chỉ là bước phát hiện; hãy mở văn bản gốc để xác minh.</p><div class="actions"><a class="btn alt" href="${url}" target="_blank" rel="noopener">Tìm trên nguồn này ↗</a><a class="btn light" href="${s.url}" target="_blank" rel="noopener">Mở cổng chính thức</a><button class="btn light" data-savequery="${esc(q)}" data-source="${k}">☆ Lưu truy vấn</button></div></article>`}).join('');
+ $('searchLinks').innerHTML=cards;$('queryLabel').textContent=q+' · '+targets.length+' nguồn';document.querySelectorAll('[data-savequery]').forEach(b=>b.onclick=()=>saveItem({kind:'query',query:b.dataset.savequery,source:b.dataset.source,title:b.dataset.savequery+' – '+sources[b.dataset.source].name}));
+}
+function saveItem(item){let key=JSON.stringify(item);if(!saved.some(x=>JSON.stringify(x)===key)){saved.unshift({...item,savedAt:new Date().toISOString()});localStorage.setItem('v08legalSaved',JSON.stringify(saved));}renderSaved();$('savedCount').textContent=saved.length;}
+function renderCats(){$('categories').innerHTML=cats.map(c=>`<button class="cat ${activeDomain===c[0]?'selected':''}" data-cat="${esc(c[0])}"><i>${c[1]}</i><b>${esc(c[0])}</b><small>${esc(c[2])}</small></button>`).join('');document.querySelectorAll('[data-cat]').forEach(b=>b.onclick=()=>{activeDomain=activeDomain===b.dataset.cat?'':b.dataset.cat;$('domain').value=activeDomain;renderCats();search();});}
+function switchTab(id){document.querySelectorAll('.tab').forEach(b=>b.classList.toggle('active',b.dataset.tab===id));['searchPane','updatesPane','relationPane','comparePane','savedPane','sourcesPane'].forEach(x=>$(x).classList.toggle('hide',x!==id));if(id==='savedPane')renderSaved();}
+document.querySelectorAll('[data-tab]').forEach(b=>b.onclick=()=>switchTab(b.dataset.tab));
+document.querySelectorAll('[data-domain]').forEach(b=>b.onclick=()=>{document.querySelectorAll('[data-domain]').forEach(x=>x.classList.remove('active'));b.classList.add('active');activeDomain=b.dataset.domain;$('domain').value=activeDomain;renderCats();search();});
+$('search').onclick=search;$('q').addEventListener('keydown',e=>{if(e.key==='Enter')search()});
+function buildUpdates(){const items=[
+ ['Văn bản mới ban hành','văn bản mới ban hành luật nghị định thông tư 2026 2027'],
+ ['Văn bản sắp có hiệu lực','văn bản quy phạm pháp luật sắp có hiệu lực 2027'],
+ ['Văn bản hết hiệu lực / bị bãi bỏ','văn bản hết hiệu lực bãi bỏ thay thế 2026 2027'],
+ ['Văn bản sửa đổi, bổ sung','văn bản sửa đổi bổ sung nghị định thông tư 2026 2027'],
+ ['Quy chuẩn, tiêu chuẩn xây dựng','QCVN TCVN xây dựng mới ban hành sửa đổi 2026 2027'],
+ ['Thông tin pháp luật ngành xây dựng','quy định pháp luật xây dựng mới 2026 2027']
+ ];$('updateCards').innerHTML=items.map(x=>`<article class="card doc"><span class="kind">Theo dõi cập nhật</span><h3>${x[0]}</h3><p>Tìm tin và văn bản cập nhật trên các cổng nhà nước. Kiểm tra ngày đăng và văn bản gốc.</p><div class="actions"><a class="btn alt" target="_blank" rel="noopener" href="${googleUrl(x[1],['vbpl.vn','vanban.chinhphu.vn','congbao.chinhphu.vn','moj.gov.vn'])}">Tra cứu cập nhật ↗</a></div></article>`).join('');}
+$('relSearch').onclick=()=>{let q=$('relq').value.trim();if(!q)return;let queries=[['Quan hệ văn bản tại CSDL quốc gia',`"${q}" sửa đổi bổ sung thay thế bãi bỏ hiệu lực`],['Văn bản liên quan trên Cổng Chính phủ',`"${q}" văn bản liên quan sửa đổi thay thế`],['Văn bản hợp nhất',`"${q}" văn bản hợp nhất`]];$('relLinks').innerHTML=queries.map(x=>`<article class="card doc"><h3>${x[0]}</h3><p>${esc(x[1])}</p><div class="actions"><a class="btn alt" target="_blank" rel="noopener" href="${googleUrl(x[1],['vbpl.vn','vanban.chinhphu.vn','congbao.chinhphu.vn'])}">Tìm quan hệ ↗</a></div></article>`).join('');};
+function compareText(){let a=$('oldText').value.split(/\r?\n/),b=$('newText').value.split(/\r?\n/);let n=a.length,m=b.length;if(n*m>160000){$('diffResult').textContent='Nội dung quá dài để so sánh trực tiếp. Hãy chia nhỏ theo điều/khoản.';return;}let dp=Array.from({length:n+1},()=>new Uint32Array(m+1));for(let i=n-1;i>=0;i--)for(let j=m-1;j>=0;j--)dp[i][j]=a[i]===b[j]?dp[i+1][j+1]+1:Math.max(dp[i+1][j],dp[i][j+1]);let out=[],i=0,j=0;while(i<n||j<m){if(i<n&&j<m&&a[i]===b[j]){out.push(['=',a[i++]]);j++;}else if(j<m&&(i===n||dp[i][j+1]>=dp[i+1][j]))out.push(['+',b[j++]]);else out.push(['-',a[i++]]);}let removed=out.filter(x=>x[0]==='-').length,added=out.filter(x=>x[0]==='+').length;$('diffResult').innerHTML=`<div class="doc-top"><b>Kết quả đối chiếu từng dòng</b><span class="status">-${removed} dòng / +${added} dòng</span></div><pre style="white-space:pre-wrap;line-height:1.65;font:12px Consolas,monospace">${out.map(x=>`<span style="color:${x[0]==='+'?'#087c59':x[0]==='-'?'#c43d49':'#61758b'}">${x[0]} ${esc(x[1])}</span>`).join('\n')}</pre>`;}
+$('compare').onclick=compareText;$('clearCompare').onclick=()=>{$('oldText').value='';$('newText').value='';$('diffResult').textContent='Đã xóa nội dung.'};
+function renderSaved(){$('savedCount').textContent=saved.length;$('savedList').innerHTML=saved.length?saved.map((x,i)=>`<div class="saveditem"><b>${esc(x.title||x.query||'Truy vấn đã lưu')}</b><small>${esc(x.source||'')} · ${new Date(x.savedAt).toLocaleString('vi-VN')}</small><div class="actions"><button class="btn alt" data-reopen="${i}">Mở lại</button><button class="btn light" data-remove="${i}">Xóa</button></div></div>`).join(''):'<div class="card doc">Chưa có mục nào được lưu.</div>';document.querySelectorAll('[data-reopen]').forEach(b=>b.onclick=()=>{let x=saved[+b.dataset.reopen];$('q').value=x.query||x.title;switchTab('searchPane');search()});document.querySelectorAll('[data-remove]').forEach(b=>b.onclick=()=>{saved.splice(+b.dataset.remove,1);localStorage.setItem('v08legalSaved',JSON.stringify(saved));renderSaved();});}
+$('exportSaved').onclick=()=>{let blob=new Blob([JSON.stringify(saved,null,2)],{type:'application/json'}),a=document.createElement('a');a.href=URL.createObjectURL(blob);a.download='VANLAISTU08_LEGAL_HUB_SAVED.json';a.click();URL.revokeObjectURL(a.href)};
+$('importSaved').onclick=()=>$('importFile').click();$('importFile').onchange=async e=>{try{let arr=JSON.parse(await e.target.files[0].text());if(Array.isArray(arr)){saved=[...arr,...saved];localStorage.setItem('v08legalSaved',JSON.stringify(saved));renderSaved();}}catch(err){alert('File JSON không hợp lệ.')}};
+$('saveConfig').onclick=()=>{localStorage.setItem('v08legalConfig',JSON.stringify({endpoint:$('apiEndpoint').value,note:$('apiNote').value}));$('configMsg').textContent='Đã lưu ghi chú trên thiết bị.'};
+try{let c=JSON.parse(localStorage.getItem('v08legalConfig')||'{}');$('apiEndpoint').value=c.endpoint||'';$('apiNote').value=c.note||'';}catch(e){}
+renderCats();buildUpdates();renderSaved();$('savedCount').textContent=saved.length;
+if('serviceWorker' in navigator && location.protocol.startsWith('http'))navigator.serviceWorker.register('./sw.js').catch(()=>{});
+</script></body></html>

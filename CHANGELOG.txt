@@ -1,0 +1,1 @@
+V1.0 – Khởi tạo Legal Hub PWA theo giao diện mẫu; thêm tra cứu theo miền nguồn chính thức, bộ lọc, theo dõi cập nhật, truy vấn quan hệ hiệu lực, so sánh văn bản, lưu và xuất/nhập truy vấn, PWA cache.
